@@ -2,7 +2,10 @@ import React from 'react';
 // Mengimpor komponen-komponen yang telah kita buat dari folder 'components'
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import About from './components/About'; // Import About
 import Projects from './components/Projects';
+import Contact from './components/Contact';
+import Footer from './components/Footer';
 
 // App adalah komponen utama (Parent Component) yang akan membungkus semua komponen lain (Child Components).
 function App() {
@@ -17,12 +20,13 @@ function App() {
       <main>
         {/* Menampilkan bagian Hero (Perkenalan Diri) */}
         <Hero />
-
-        {/* Menampilkan bagian Projects (Portofolio) */}
+        <About />    {/* Tampilkan About */}
         <Projects />
+        <Contact />  {/* Tampilkan Contact */}
       </main>
 
       {/* TODO: [Tugas Tambahan Peserta] Buat komponen Footer.jsx sederhana di dalam src/components/ dan tampilkan di bawah sini */}
+      <Footer />
     </>
   );
 }

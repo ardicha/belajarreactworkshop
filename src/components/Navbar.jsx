@@ -19,7 +19,7 @@ const Navbar = () => {
           {/* Bagian Logo */}
           <div className="flex-shrink-0 flex items-center">
             {/* TODO: [Tugas Peserta] Ubah "MyPortfolio" menjadi namamu atau inisialmu */}
-            <span className="font-bold text-xl text-indigo-600">MyPortfolio</span>
+            <span className="font-bold text-xl text-indigo-600">lycha's portofolio</span>
           </div>
 
           {/* Bagian Link Navigasi (Tersembunyi di layar kecil/HP dengan 'hidden', tampil di tablet ke atas dengan 'md:flex') */}
@@ -27,6 +27,8 @@ const Navbar = () => {
             {/* hover:text-indigo-600 akan mengubah warna teks saat cursor diarahkan ke link */}
             <a href="#home" className="text-gray-700 hover:text-indigo-600 transition-colors">Home</a>
             <a href="#projects" className="text-gray-700 hover:text-indigo-600 transition-colors">Projects</a>
+            <a href="#contact" className="text-gray-700 hover:text-indigo-600 transition-colors">Contact</a>
+            <a href="#about" className="text-gray-700 hover:text-indigo-600 transition-colors">About</a>
 
             {/* TODO: [Tugas Peserta] Tambahkan link baru, misalnya "Contact" atau "About" di bawah baris ini */}
 

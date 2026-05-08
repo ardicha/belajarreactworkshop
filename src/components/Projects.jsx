@@ -67,6 +67,14 @@ const Projects = () => {
                 </div>
 
                 {/* TODO: [Tugas Peserta] Tambahkan tombol "View Project" di bawah badge teknologi ini */}
+                <div className="mt-6">
+                  <a
+                    href="#"
+                    className="inline-block w-full text-center bg-indigo-600 hover:bg-indigo-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-300"
+                  >
+                    View Project
+                  </a>
+                </div>
 
               </div>
             </div>
